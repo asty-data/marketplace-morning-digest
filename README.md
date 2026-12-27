@@ -4,6 +4,8 @@
 
 ![Схема решения](docs/architecture.png)
 
+> **Видеообзор решения с голосом (2 мин):** [скачать / посмотреть screencast_final.mp4](https://github.com/asty-data/marketplace-morning-digest/releases/download/v1.0/screencast_final.mp4)
+
 ---
 
 ## Почему решение устроено именно так
@@ -75,8 +77,8 @@
 Требуется только **Python 3.10+** (внешние пакеты не нужны).
 
 ```bash
-git clone <url-репозитория>
-cd <папка-репозитория>
+git clone https://github.com/asty-data/marketplace-morning-digest.git
+cd marketplace-morning-digest
 
 # 1. Настроить ключи (файл .env добавлен в .gitignore)
 cp .env.example .env
